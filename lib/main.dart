@@ -1,3 +1,4 @@
+import 'main_code/features/snippets/presentation/home_screen.dart';
 import 'firebase_options.dart';
 import 'main_code/core/theme/app_them.dart';
 import 'main_code/features/auth/presentation/screens/login_screen.dart';
@@ -22,6 +23,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
       theme: appTheme,
       home: StreamBuilder(
@@ -35,7 +37,7 @@ class MyApp extends StatelessWidget {
                   child: Text('حدث خطأ ما، يرجى المحاولة لاحقاً'));
             }
             if (snapshot.hasData) {
-              return const SplashScreen();
+              return const HomeScreen();
             }
             return const LoginScreen();
           }),

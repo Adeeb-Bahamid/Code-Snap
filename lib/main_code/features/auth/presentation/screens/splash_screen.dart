@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-
 import '../../../../core/widget/logo.dart';
 import '../widgets/moving_progress_bar.dart';
 
